@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Continuidad</title>
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <header class="hero">
+
+<nav class="top-nav">
+  <a class="brand" href="../index.html">Límites Lab</a>
+  <div class="nav-links">
+    <a href="limites.html" data-page="limites">Límites</a>
+    <a href="continuidad.html" data-page="continuidad" class="active">Continuidad</a>
+    <a href="asintotas.html" data-page="asintotas">Asíntotas</a>
+    <a href="graficador.html" data-page="graficador">Análisis gráfico</a>
+    <a href="practica.html" data-page="practica">Práctica</a>
+  </div>
+</nav>
+
+    <section class="hero-content">
+      <p class="eyebrow">Módulo 02</p>
+      <h1>Continuidad y discontinuidades</h1>
+      <p>Evalúa las tres condiciones de continuidad en un punto y clasifica el tipo de discontinuidad.</p>
+    </section>
+  </header>
+
+  <main class="page-layout">
+    <aside class="card controls">
+      <h2>Función</h2>
+      <label>
+        Caso
+        <select id="caseSelect"></select>
+      </label>
+
+      <div class="button-grid">
+        <button id="checkBtn">Evaluar continuidad</button>
+      </div>
+
+      <section class="tool-card">
+        <h3>Clasificación</h3>
+        <div id="classificationBox" class="feedback"></div>
+      </section>
+    </aside>
+
+    <section class="card main-card">
+      <section class="formula-grid">
+        <article>
+          <p class="section-label">Función</p>
+          <div id="formulaBox" class="math-box"></div>
+        </article>
+        <article>
+          <p class="section-label">Punto de análisis</p>
+          <div id="pointBox" class="math-box"></div>
+        </article>
+      </section>
+
+      <section class="tool-card">
+        <h2>Condiciones de continuidad</h2>
+        <div id="conditionsGrid" class="condition-grid"></div>
+      </section>
+
+      <section class="tool-card">
+        <h2>Gráfica</h2>
+        <div class="canvas-card">
+          <canvas id="continuityCanvas" width="980" height="620"></canvas>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer><p>Continuidad · condiciones, valor funcional, límite y clasificación.</p></footer>
+
+  <script src="../assets/js/shared.js"></script>
+  <script src="../assets/js/continuidad.js"></script>
+</body>
+</html>

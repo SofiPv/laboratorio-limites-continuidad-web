@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Límites laterales</title>
+  <link rel="stylesheet" href="../assets/css/styles.css" />
+</head>
+<body>
+  <header class="hero">
+
+<nav class="top-nav">
+  <a class="brand" href="../index.html">Límites Lab</a>
+  <div class="nav-links">
+    <a href="limites.html" data-page="limites" class="active">Límites</a>
+    <a href="continuidad.html" data-page="continuidad">Continuidad</a>
+    <a href="asintotas.html" data-page="asintotas">Asíntotas</a>
+    <a href="graficador.html" data-page="graficador">Análisis gráfico</a>
+    <a href="practica.html" data-page="practica">Práctica</a>
+  </div>
+</nav>
+
+    <section class="hero-content">
+      <p class="eyebrow">Módulo 01</p>
+      <h1>Límites laterales</h1>
+      <p>Calcula aproximaciones por izquierda y derecha, compara resultados y clasifica el límite bilateral.</p>
+    </section>
+  </header>
+
+  <main class="page-layout">
+    <aside class="card controls">
+      <h2>Función</h2>
+      <label>
+        Ejemplo
+        <select id="functionSelect"></select>
+      </label>
+      <label>
+        Punto a
+        <input id="pointInput" type="number" step="0.1" value="1">
+      </label>
+
+      <div class="button-grid">
+        <button id="analyzeBtn">Analizar límite</button>
+        <button id="copyBtn" class="secondary">Copiar tabla</button>
+      </div>
+
+      <section class="tool-card">
+        <h3>Resultado</h3>
+        <div id="resultBox" class="feedback"></div>
+      </section>
+    </aside>
+
+    <section class="card main-card">
+      <section class="formula-grid">
+        <article>
+          <p class="section-label">Expresión</p>
+          <div id="formulaBox" class="math-box"></div>
+        </article>
+        <article>
+          <p class="section-label">Lectura</p>
+          <div id="descriptionBox" class="math-box"></div>
+        </article>
+      </section>
+
+      <section class="tool-card">
+        <h2>Gráfica</h2>
+        <div class="canvas-card">
+          <canvas id="limitCanvas" width="980" height="620"></canvas>
+        </div>
+      </section>
+
+      <section class="tool-card">
+        <h2>Tabla de aproximación</h2>
+        <div class="table-wrapper">
+          <table id="limitTable"></table>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer><p>Límites · aproximación lateral y clasificación del límite bilateral.</p></footer>
+
+  <script src="../assets/js/shared.js"></script>
+  <script src="../assets/js/limites.js"></script>
+</body>
+</html>
